@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-17",
+  "profile": "senses-v1",
+  "dictionaryVersion": "51cf3041f4490d518bcf76bbf3943745ab401c9ef8c35b0fb4380e883e182f31",
+  "previousDictionaryVersion": "d5891746efca278f25d6ded3b124d296a62ef9ed453d4a4a07f0c665194b0b8c",
+  "legacyDictionaryVersion": "caa7e26568a660d8333321335cfbe477835dbc395959f569e9ad77e7faa08b5b",
+  "dictionarySha256": "6a1ad12698531d0da016a9dea1ea2ea6d8294faceb4f0ee1e878ee4c26634349",
+  "morphemeVersion": "4dc25f43b29196898646d5e1e51ee6866af95c3c6d4dd9ab024382868eeddddc",
+  "morphemeSha256": "228e947b38e0272fe41a4481a5be2d6aeb56b8381c2bfd0d3dcfc7615549c3fa",
+  "historyVersion": "b207e92a61491ba55f5f0cd051fa15ee648386fc8c39dcf3451862a2462454b2",
+  "historySha256": "32f99116d5113640fbf90e4259ec48624bd74944cb324bd2b6518d5b9ca8fa80",
+  "sourceVersion": "2c82be2de85e84949c0be388dc7682b8bcf7522d009fc2ef3150c93b07e22749",
+  "previousArticleCount": 34119,
+  "articleCount": 34126,
+  "newArticles": 7,
+  "variants": 1,
+  "verifiedReadingCount": 7,
+  "verifiedActiveRequests": 40,
+  "verifiedPublicRequests": 40,
+  "editorialSourceCommit": "0f3d92d",
+  "intake": {
+    "intakeSha256": "bbd9faa05f0b497f01978482e27485ced35b4733214035e034a5eeed931bcd7a",
+    "cases": 9842,
+    "witnesses": 12903,
+    "newCases": 9691,
+    "previousCases": 151,
+    "previousAccepted": 2,
+    "previousCasesChanged": 0,
+    "states": {
+      "new": 9840,
+      "accepted": 2
+    }
+  }
+}
