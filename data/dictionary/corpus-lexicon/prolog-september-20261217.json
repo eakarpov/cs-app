@@ -1,0 +1,190 @@
+[
+  {
+    "editorialLemma": "двократы",
+    "kind": "variant",
+    "lexemeId": "68399a217310e32be5d779d9",
+    "headword": "двокра́ты",
+    "pos": "other",
+    "definition": null,
+    "note": "Графико-словообразовательный вариант существующего наречия «двакра́ты». Пролог 1642 года, кадр 135, даёт «двократы и трикраты». СРЯ XI–XVII вв., вып. 4, выделяет двократы/двократъ со значением «дважды».",
+    "sources": [
+      "https://slavistik-portal.de/datenpool/ksl-db.html?data=880297794&page=135",
+      "https://slavistik-portal.de/en/dicthub/dict-pgl.html?let=D&pageNum=6",
+      "https://imwerden.de/pdf/polny_tserkovno-slavyansky_slovar_1900__ocr.pdf#page=175"
+    ],
+    "attestations": [
+      {
+        "day": 16,
+        "form": "двокра́ты",
+        "readingId": "f9c6e7bf4e5459fcddcedbfe",
+        "bodyRevision": "d490b041cf6c4a45bce45da15232307b77abf1313e81959376c0747cf6bbf9d7"
+      }
+    ]
+  },
+  {
+    "editorialLemma": "толма",
+    "kind": "new-lexeme",
+    "headword": "то́льма",
+    "pos": "other",
+    "definition": "Столь, настолько, до такой степени.",
+    "note": "Наречие степени. В редакции сентября «толма», при чтении 20 сентября в синодальном томе 1895 г. усиление передано по-другому. Срезневский приводит формы тольма и толма в одной статье; вариант с ь засвидетельствован и в сентябрьском Прологе 1642 г. на кадре 218. Ударение заглавной формы следует словарю Зализняка. Ударение в свидетельствах сохранено буквальным.",
+    "sources": [
+      "https://slavistik-portal.de/dicthub/dict-srezn.html?data=srezn_3-0976002",
+      "https://imwerden.de/pdf/zaliznyak_drevnerusskoe_udarenie_2019__izd.pdf#page=195",
+      "https://slavistik-portal.de/datenpool/ksl-db.html?data=880297794&page=218"
+    ],
+    "attestations": [
+      {
+        "day": 20,
+        "form": "толма̀",
+        "readingId": "f2a230624468a1d6e0adffed",
+        "bodyRevision": "daf138be5c16b98a1b7f2ef064b92b8db119dcc12261c219d0f9088afb38dccf"
+      }
+    ]
+  },
+  {
+    "editorialLemma": "стребляти",
+    "kind": "new-lexeme",
+    "headword": "стреблѧ́ти",
+    "pos": "verb",
+    "definition": "Убирать, собирать. В данном чтении — собирать Дары.",
+    "note": "Словарная лемма засвидетельствована в СРЯ XI–XVII вв., вып. 28, в аналогичном контексте о клириках с греческим συστελλόντων. В издании 1895 г., 30 сентября, абз. 635, соответствует «сгреблѧюще дары», что уточняет смысл в этом месте. Более широкие значения, в том числе «погребать» у Даля, требуют самостоятельных примеров.",
+    "sources": [
+      "https://etymolog.ruslang.ru/doc/xi-xvii_28.pdf#page=151",
+      "https://ru.wikisource.org/wiki/ТСД2/Стребляти/ДО"
+    ],
+    "attestations": [
+      {
+        "day": 30,
+        "form": "стреблѧ́юще",
+        "readingId": "8139e7dffcd433c1d1e8128b",
+        "bodyRevision": "b9839f61dafe3af35a43a1e092bb2f4e4c162e5990224b81e626bccad2d05470"
+      }
+    ]
+  },
+  {
+    "editorialLemma": "бредоква",
+    "kind": "new-lexeme",
+    "headword": "брѣдо́ква",
+    "pos": "noun",
+    "definition": "Латук, листовой салат.",
+    "note": "«Бредоквы» в опубликованной редакции, «брѣдоквы» в Прологе 1642 г., кадр 20, и «брѣдовки» в синодальном томе 1895 г., абз. 59. Заглавие со ѣ опирается на Срезневского и форму 1642 года; наблюдаемая форма из опубликованного текста сохранена.",
+    "sources": [
+      "https://rsh.inion.ru/publications/download/328/#page=155",
+      "https://slavistik-portal.de/dicthub/dict-srezn.html?data=srezn_1-0182004",
+      "https://slavistik-portal.de/datenpool/ksl-db.html?data=880297794&page=20"
+    ],
+    "attestations": [
+      {
+        "day": 2,
+        "form": "бредо́квы",
+        "readingId": "6a132e7e2a67c55699beacd6",
+        "bodyRevision": "84249152fdbccc3c468aa09cf4644b2c07b696ba9adc1add65e9bc4d128ac4e8"
+      }
+    ]
+  },
+  {
+    "editorialLemma": "клосный",
+    "kind": "new-lexeme",
+    "headword": "кло́сный",
+    "pos": "adjective",
+    "definition": "Увечный, хромой; в данном чтении также употреблено о человеке как существительное.",
+    "note": "Звательная форма «клосне» подтверждена в синодальном томе 1895 г., абз. 296. Два употребления имеют параллели в Прологе 1642 г., кадры 107–108. Заглавие и значение подтверждают СРЯ XI–XVII вв., вып. 7, церковный словарь П. Алексеева и Лексис Зизания.",
+    "sources": [
+      "https://etymolog.ruslang.ru/doc/xi-xvii_7.pdf#page=179",
+      "https://rsh.inion.ru/publications/download/3406/#page=28",
+      "https://www.oldlexicons.ru/lexis_zizanija",
+      "https://slavistik-portal.de/datenpool/ksl-db.html?data=880297794&page=108"
+    ],
+    "attestations": [
+      {
+        "day": 12,
+        "form": "Кло́снагѡ",
+        "readingId": "fdb3e13418efd2630a6b0540",
+        "bodyRevision": "dd8af08612d60eced1372578a2d6b071d5d178900a8642cbed14b19e41bfe0b7"
+      },
+      {
+        "day": 12,
+        "form": "Кло́сне",
+        "readingId": "fdb3e13418efd2630a6b0540",
+        "bodyRevision": "dd8af08612d60eced1372578a2d6b071d5d178900a8642cbed14b19e41bfe0b7"
+      }
+    ]
+  },
+  {
+    "editorialLemma": "отвернь",
+    "kind": "new-lexeme",
+    "headword": "ѿве́рнь",
+    "pos": "other",
+    "definition": "Наоборот, вопреки тому, как следовало бы.",
+    "note": "Наречие, а не существительное со значением «поворот». СРЯ XI–XVII вв., вып. 13, приводит тот же контекст по Измарагду. Чтение подтверждается в Прологе 1642 г., кадр 154; синодальный том 1895 г., абз. 432, заменяет его на «иначе».",
+    "sources": [
+      "https://etymolog.ruslang.ru/doc/xi-xvii_13.pdf#page=191",
+      "https://etymolog.ruslang.ru/doc/essja39.pdf#page=144",
+      "https://slavistik-portal.de/datenpool/ksl-db.html?data=880297794&page=154"
+    ],
+    "attestations": [
+      {
+        "day": 19,
+        "form": "ѿве́рнь",
+        "readingId": "0eff223c14b3619797ff91b3",
+        "bodyRevision": "122b9f39924184d713ceba9838746eca17383d82a175c57d155ccb29e2795a6f"
+      }
+    ]
+  },
+  {
+    "editorialLemma": "прикуп",
+    "kind": "new-lexeme",
+    "headword": "прикꙋ́пъ",
+    "pos": "noun",
+    "definition": "Барыш, прибыль, выгода.",
+    "note": "Форма «прикупы» подтверждена в синодальном томе 1895 г., абз. 65, и в Прологе 1642 г., кадр 24. Самостоятельная словарная лемма со значением прибыли подтверждается кратким церковнославянским словарём и словарём к Русской Правде.",
+    "sources": [
+      "https://pstgu.ru/download/1183389980.tom_4.pdf#page=635",
+      "https://djvu.online/file/yLG6IaKRWT3ci",
+      "https://slavistik-portal.de/datenpool/ksl-db.html?data=880297794&page=24"
+    ],
+    "attestations": [
+      {
+        "day": 2,
+        "form": "прикꙋ́пы",
+        "readingId": "6a132e7e2a67c55699beacd6",
+        "bodyRevision": "84249152fdbccc3c468aa09cf4644b2c07b696ba9adc1add65e9bc4d128ac4e8"
+      }
+    ]
+  },
+  {
+    "editorialLemma": "срабный",
+    "kind": "pending",
+    "note": "Чтение «срабныя» подтверждено редактором в опубликованной сентябрьской редакции. В словаре есть «сорабъ». Пока не найдено независимого подтверждения именно прилагательной основы для этого места; нужна параллель к чтению, чтобы отделить самостоятельное субстантивированное прилагательное от варианта или повреждённой формы существительного.",
+    "sources": [],
+    "attestations": [
+      {
+        "day": 1,
+        "form": "срабны́ѧ",
+        "readingId": "6a0b72a8360f9461b2eb95f8",
+        "bodyRevision": "664e227746d54c1b9376ff861d24a9522a166ed46fb2d39c20d7908029ad69d4"
+      }
+    ]
+  },
+  {
+    "editorialLemma": "томище",
+    "kind": "new-lexeme",
+    "headword": "томи́ще",
+    "pos": "noun",
+    "definition": "Горячий, термальный источник.",
+    "note": "«Томищь» — родительный множественного числа от существительного среднего рода. СРЯ XI–XVII вв., вып. 30, приводит то же место по Великим Минеям Четьим, с греческим соответствием «тёплые воды». В синодальном томе 1895 г., абз. 240, и в Прологе 1642 г., кадр 84, — «теплых вод». Этимология не утверждается.",
+    "sources": [
+      "https://etymolog.ruslang.ru/doc/xi-xvii_30.pdf#page=28",
+      "https://slavistik-portal.de/datenpool/ksl-db.html?data=880297794&page=84"
+    ],
+    "attestations": [
+      {
+        "day": 10,
+        "form": "томи́щь",
+        "readingId": "11634be1755bb1cde10bec05",
+        "bodyRevision": "270a8e11d6471891fe174972b2c89dd105bc0685420f534915725b7790cd6d30"
+      }
+    ]
+  }
+]
